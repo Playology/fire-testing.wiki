@@ -1,1 +1,3 @@
-Welcome to the fire-testing wiki!
+## Welcome to the wiki for @ngxtend/fire-testing
+
+[Contributing](Contributing.md)
